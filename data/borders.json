@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "note": "Coordinates are [lon, lat] for drawing only; lines are interpolated linearly in lon/lat (so parallels and meridians look straight). Geometry type 'mesh' means the shared border of two countries is taken from the world-atlas countries-50m data itself.",
+    "checked": "2026-12-21"
+  },
+  "borders": [
+    {
+      "id": "us-canada-49", "kind": "straight",
+      "name": {"en": "USA–Canada: the 49th parallel", "tr": "ABD–Kanada: 49. paralel"},
+      "geometry": {"lines": [[[-95.15, 49.0], [-123.32, 49.0]]]},
+      "year": "1818 / 1846",
+      "instrument": {"en": "Convention of 1818; Oregon Treaty (15 June 1846)", "tr": "1818 Sözleşmesi; Oregon Antlaşması (15 Haziran 1846)"},
+      "drawnBy": {"en": "Britain and the United States", "tr": "Britanya ve Amerika Birleşik Devletleri"},
+      "text": {"en": "The 1818 convention ran the boundary along the 49th parallel from Minnesota to the Rocky Mountains (then the 'Stony Mountains'). The 1846 Oregon Treaty extended the same parallel west to the channel between Vancouver Island and the mainland. A parallel was chosen because it was easy to state in a treaty long before the land had been surveyed.", "tr": "1818 sözleşmesi sınırı Minnesota'dan Kayalık Dağları'na (o zamanki adıyla 'Stony Mountains') kadar 49. paralel boyunca çizdi. 1846 Oregon Antlaşması aynı paraleli Vancouver Adası ile anakara arasındaki kanala kadar batıya uzattı. Arazi henüz haritalanmamışken bir antlaşma metninde kolayca ifade edilebildiği için paralel seçildi."},
+      "myth": {"verdict": "nuance", "en": "The line was fixed on paper first; the Oregon Treaty wording about 'the middle of the channel' did not say which channel was meant.", "tr": "Çizgi önce kâğıt üzerinde belirlendi; Oregon Antlaşması'ndaki 'kanalın ortası' ifadesi hangi kanalın kastedildiğini belirtmedi."},
+      "sources": [{"t": "Oregon Treaty", "u": "https://en.wikipedia.org/wiki/Oregon_Treaty"}, {"t": "Canada–United States border", "u": "https://en.wikipedia.org/wiki/Canada%E2%80%93United_States_border"}]
+    },
+    {
+      "id": "egypt-sudan-22", "kind": "straight",
+      "name": {"en": "Egypt–Sudan: the 22nd parallel, Halaib and Bir Tawil", "tr": "Mısır–Sudan: 22. paralel, Halayib ve Bir Tavil"},
+      "geometry": {"lines": [[[25.0, 22.0], [36.9, 22.0]]]}, "focus": [33.5, 22.0, 7],
+      "year": "1899 / 1902",
+      "instrument": {"en": "Anglo-Egyptian Condominium agreement (1899); administrative boundary (1902)", "tr": "Anglo-Mısır Kondominyum anlaşması (1899); idari sınır (1902)"},
+      "drawnBy": {"en": "British colonial administration", "tr": "Britanya sömürge yönetimi"},
+      "text": {"en": "In 1899 Britain divided Egypt from Anglo-Egyptian Sudan along the 22nd parallel. In 1902 a separate administrative line was drawn to ease the administration of nomadic groups, which put the Halaib Triangle under Sudan and Bir Tawil under Egypt. Because Egypt cites the 1899 line and Sudan the 1902 line, each claims the area the other's line would give it, and Bir Tawil is claimed by no one.", "tr": "1899'da Britanya, Mısır'ı Anglo-Mısır Sudanı'ndan 22. paralel boyunca ayırdı. 1902'de göçebe grupların yönetimini kolaylaştırmak için ayrı bir idari çizgi çizildi; bu çizgi Halayib Üçgeni'ni Sudan'a, Bir Tavil'i Mısır'a bağladı. Mısır 1899, Sudan 1902 çizgisini esas aldığı için her biri diğerinin çizgisinin kendisine bıraktığı bölgeyi sahiplenir ve Bir Tavil'i kimse talep etmez."},
+      "myth": {"verdict": "fact", "en": "Bir Tawil really is unclaimed under the de facto 1899 border: the only such land outside the polar regions. Egypt has controlled Halaib since the 1990s; Sudan still claims it.", "tr": "Bir Tavil, fiilî 1899 sınırına göre gerçekten sahipsizdir ve kutuplar dışındaki tek böyle topraktır. Mısır 1990'lardan beri Halayib'i denetler; Sudan hâlâ üzerinde hak iddia eder."},
+      "sources": [{"t": "Egypt–Sudan border", "u": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Sudan_border"}, {"t": "Bir Tawil", "u": "https://en.wikipedia.org/wiki/Bir_Tawil"}, {"t": "Halaib Triangle", "u": "https://en.wikipedia.org/wiki/Halaib_Triangle"}]
+    },
+    {
+      "id": "libya-egypt-25e", "kind": "straight",
+      "name": {"en": "Libya–Egypt: the 25th meridian east", "tr": "Libya–Mısır: 25. doğu meridyeni"},
+      "geometry": {"lines": [[[25.0, 31.35], [25.0, 22.0]]]},
+      "year": "1925",
+      "instrument": {"en": "Egypt–Italy treaty, 6 December 1925 (ratified by Egypt 1932–33)", "tr": "Mısır–İtalya antlaşması, 6 Aralık 1925 (Mısır onayı 1932–33)"},
+      "drawnBy": {"en": "Italy (ruling Libya) and Egypt, under British influence", "tr": "İtalya (Libya'nın yöneticisi) ve Mısır; Britanya etkisiyle"},
+      "text": {"en": "An 1841 Ottoman decree had set a vaguer boundary further east. The 1925 treaty fixed the present line, which follows the 25th meridian east from near the Mediterranean south to the Sudan tripoint. About 1,115 km long, it was marked with pillars in 1926–27 and adjusted slightly in 1937–38.", "tr": "1841 tarihli bir Osmanlı fermanı, daha doğuda belirsiz bir sınır çizmişti. 1925 antlaşması bugünkü çizgiyi, Akdeniz yakınından güneye Sudan üçlü noktasına kadar 25. doğu meridyeni boyunca sabitledi. Yaklaşık 1.115 km uzunluğundaki sınır 1926–27'de direklerle işaretlendi, 1937–38'de küçük değişiklikler gördü."},
+      "myth": {"verdict": "nuance", "en": "Egypt later pushed for a line at 24°E that would include the Jaghbub oasis, but the claims appear to have been dropped by the early 1950s.", "tr": "Mısır sonradan Cağbub vahasını içerecek şekilde 24°D çizgisini istedi, ancak bu taleplerden 1950'lerin başında vazgeçilmiş görünüyor."},
+      "sources": [{"t": "Egypt–Libya border", "u": "https://en.wikipedia.org/wiki/Egypt%E2%80%93Libya_border"}]
+    },
+    {
+      "id": "algeria-sahel", "kind": "straight",
+      "name": {"en": "Algeria–Mali, Niger and Mauritania: French Saharan lines", "tr": "Cezayir–Mali, Nijer ve Moritanya: Fransız Sahra çizgileri"},
+      "geometry": {"mesh": [["Algeria", "Mali"], ["Algeria", "Niger"], ["Algeria", "Mauritania"]]},
+      "year": "1905 / 1909",
+      "instrument": {"en": "Agreement of 7 June 1905 and the Niamey Convention (1909)", "tr": "7 Haziran 1905 anlaşması ve Niyame Sözleşmesi (1909)"},
+      "drawnBy": {"en": "French colonial administrators (French West Africa vs. French Algeria)", "tr": "Fransız sömürge yöneticileri (Fransız Batı Afrikası ile Fransız Cezayiri arasında)"},
+      "text": {"en": "These lines began as an internal French boundary between French West Africa and French Algeria. They run in a few long straight segments across the Sahara: the Algeria–Mauritania border is a single line of about 460 km, and Algeria–Niger is three straight segments. They became international frontiers when Mali and Niger (1960) and Algeria (1962) became independent.", "tr": "Bu çizgiler, Fransız Batı Afrikası ile Fransız Cezayiri arasında Fransa'nın kendi içindeki bir idari sınır olarak başladı. Sahra boyunca birkaç uzun düz parça halinde uzanır: Cezayir–Moritanya sınırı yaklaşık 460 km'lik tek bir çizgidir, Cezayir–Nijer sınırı ise üç düz parçadan oluşur. Mali ve Nijer (1960) ile Cezayir (1962) bağımsız olunca uluslararası sınıra dönüştüler."},
+      "myth": {"verdict": "fact", "en": "These lines were drawn by a single colonial power inside its own empire, not negotiated between neighbours.", "tr": "Bu çizgiler komşular arasındaki pazarlıkla değil, tek bir sömürge gücü tarafından kendi imparatorluğu içinde çizildi."},
+      "sources": [{"t": "Algeria–Mali border", "u": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Mali_border"}, {"t": "Algeria–Niger border", "u": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Niger_border"}, {"t": "Algeria–Mauritania border", "u": "https://en.wikipedia.org/wiki/Algeria%E2%80%93Mauritania_border"}]
+    },
+    {
+      "id": "sykes-picot-line", "kind": "agreement",
+      "name": {"en": "Sykes–Picot (1916): the agreement line, not a border", "tr": "Sykes–Picot (1916): anlaşma çizgisi, sınır değil"},
+      "geometry": {"lines": [[[35.08, 32.93], [44.39, 35.47]]]},
+      "year": "1916",
+      "instrument": {"en": "Sykes–Picot Agreement (initialled 3 January 1916; confirmed by letters in May 1916)", "tr": "Sykes–Picot Anlaşması (3 Ocak 1916'da parafe edildi; Mayıs 1916'da mektuplarla onaylandı)"},
+      "drawnBy": {"en": "Mark Sykes (Britain) and François Georges-Picot (France), with Russian assent", "tr": "Mark Sykes (Britanya) ve François Georges-Picot (Fransa); Rusya'nın onayıyla"},
+      "text": {"en": "The secret agreement divided Ottoman Arab lands into British and French zones of control and influence. Sykes described a line 'from the e in Acre to the last k in Kirkuk' as the limit of the British belt he wanted. The dashed line here is only that rough description; it was never a border.", "tr": "Gizli anlaşma, Osmanlı'nın Arap topraklarını Britanya ve Fransa'nın denetim ve nüfuz bölgelerine ayırdı. Sykes, istediği Britanya kuşağının sınırını 'Akka'daki e harfinden Kerkük'teki son k harfine' uzanan bir çizgi olarak tarif etti. Buradaki kesikli çizgi yalnızca bu kaba tarifin çizimidir; hiçbir zaman sınır olmadı."},
+      "myth": {"verdict": "myth", "en": "Myth: 'Sykes–Picot drew today's borders.' Fact: Palestine and Mosul were reassigned to Britain in 1918, and the real borders came from San Remo (1920) and later mandate-era agreements.", "tr": "Efsane: 'Sykes–Picot bugünkü sınırları çizdi.' Gerçek: Filistin ve Musul 1918'de Britanya'ya bırakıldı; gerçek sınırlar San Remo (1920) ve sonraki manda dönemi anlaşmalarından çıktı."},
+      "sources": [{"t": "Sykes–Picot Agreement", "u": "https://en.wikipedia.org/wiki/Sykes%E2%80%93Picot_Agreement"}]
+    },
+    {
+      "id": "syria-iraq", "kind": "straight",
+      "name": {"en": "Syria–Iraq: a mandate-era border", "tr": "Suriye–Irak: manda dönemi sınırı"},
+      "geometry": {"mesh": [["Syria", "Iraq"]]},
+      "year": "1920–1932",
+      "instrument": {"en": "Paulet–Newcombe Agreement (1920–23); League of Nations commission review (1932)", "tr": "Paulet–Newcombe Anlaşması (1920–23); Milletler Cemiyeti komisyonu incelemesi (1932)"},
+      "drawnBy": {"en": "France (Syria mandate) and Britain (Iraq mandate)", "tr": "Fransa (Suriye mandası) ve Britanya (Irak mandası)"},
+      "text": {"en": "After San Remo (1920), France held the Syria mandate and Britain the Iraq mandate. A series of Franco-British agreements, known together as Paulet–Newcombe, amended the 'A zone' of Sykes–Picot and produced the Iraq–Syria and Jordan–Syria lines. A League of Nations commission reviewed the boundary in 1932 and it was finalised. It is about 599 km long and runs in short straight segments, ending at the Tigris.", "tr": "San Remo'dan (1920) sonra Suriye mandası Fransa'da, Irak mandası Britanya'daydı. Birlikte Paulet–Newcombe olarak anılan bir dizi Fransız-Britanya anlaşması, Sykes–Picot'nun 'A bölgesi'ni değiştirerek Irak–Suriye ve Ürdün–Suriye çizgilerini oluşturdu. Sınırı 1932'de bir Milletler Cemiyeti komisyonu inceledi ve kesinleşti. Yaklaşık 599 km uzunluğundadır; kısa düz parçalardan oluşur ve Dicle'de biter."},
+      "myth": {"verdict": "myth", "en": "It is often called 'the Sykes–Picot line', but it follows the mandate agreements of 1920–23, not the 1916 map.", "tr": "Sık sık 'Sykes–Picot çizgisi' denir, ama 1916 haritasını değil, 1920–23 manda anlaşmalarını izler."},
+      "sources": [{"t": "Iraq–Syria border", "u": "https://en.wikipedia.org/wiki/Iraq%E2%80%93Syria_border"}, {"t": "Sykes–Picot Agreement", "u": "https://en.wikipedia.org/wiki/Sykes%E2%80%93Picot_Agreement"}]
+    },
+    {
+      "id": "jordan-iraq", "kind": "straight",
+      "name": {"en": "Jordan–Iraq: straight lines of the mandate era", "tr": "Ürdün–Irak: manda dönemi düz çizgileri"},
+      "geometry": {"mesh": [["Jordan", "Iraq"]]},
+      "year": "1932 / 1984",
+      "instrument": {"en": "Exchange of notes, July–August 1932; revision of 1984", "tr": "Nota teatisi, Temmuz–Ağustos 1932; 1984 revizyonu"},
+      "drawnBy": {"en": "Britain with Emir Abdullah of Transjordan; later Jordan and Iraq", "tr": "Britanya ve Ürdün Emiri Abdullah; sonra Ürdün ve Irak"},
+      "text": {"en": "When the Emirate of Transjordan was created in 1921, no precise boundary with Iraq was drawn. A 1932 exchange of notes agreed one straight line; a 1984 revision replaced it with the present six straight lines, partly so that the Ruwayshid air base lay clearly inside Iraq. The border is about 179 km long.", "tr": "Ürdün Emirliği 1921'de kurulduğunda Irak ile kesin bir sınır çizilmedi. 1932'de nota teatisiyle tek bir düz çizgi kabul edildi; 1984'teki revizyon bunun yerine bugünkü altı düz çizgiyi getirdi, bunun bir nedeni Ruveyşid hava üssünün açıkça Irak içinde kalmasıydı. Sınır yaklaşık 179 km uzunluğundadır."},
+      "myth": null,
+      "sources": [{"t": "Iraq–Jordan border", "u": "https://en.wikipedia.org/wiki/Iraq%E2%80%93Jordan_border"}]
+    },
+    {
+      "id": "jordan-saudi", "kind": "straight",
+      "name": {"en": "Jordan–Saudi Arabia: nine straight lines", "tr": "Ürdün–Suudi Arabistan: dokuz düz çizgi"},
+      "geometry": {"mesh": [["Jordan", "Saudi Arabia"]]},
+      "year": "1925 / 1965",
+      "instrument": {"en": "Hadda Agreement (2 Nov 1925), confirmed by the Treaty of Jeddah (1927); border treaty of 9 Aug 1965", "tr": "Hadda Anlaşması (2 Kasım 1925), Cidde Antlaşması (1927) ile teyit; 9 Ağustos 1965 sınır antlaşması"},
+      "drawnBy": {"en": "Britain (for Transjordan) and the Sultan of Nejd; later Jordan and Saudi Arabia", "tr": "Britanya (Transürdün adına) ve Necid Sultanı; sonra Ürdün ve Suudi Arabistan"},
+      "text": {"en": "The 1925 Hadda Agreement set the boundary as six straight lines and gave Transjordan a short outlet on the Gulf of Aqaba. The 1965 treaty produced the present nine-line alignment of about 731 km and gave Jordan roughly 18 km more coastline. Straight lines were practical in a thinly populated desert.", "tr": "1925 Hadda Anlaşması sınırı altı düz çizgi olarak belirledi ve Transürdün'e Akabe Körfezi'nde kısa bir çıkış verdi. 1965 antlaşması yaklaşık 731 km'lik bugünkü dokuz çizgili hattı oluşturdu ve Ürdün'e yaklaşık 18 km daha kıyı kazandırdı. Seyrek nüfuslu çölde düz çizgiler pratik bir çözümdü."},
+      "myth": null,
+      "sources": [{"t": "Jordan–Saudi Arabia border", "u": "https://en.wikipedia.org/wiki/Jordan%E2%80%93Saudi_Arabia_border"}]
+    },
+    {
+      "id": "winstons-hiccup", "kind": "straight",
+      "name": {"en": "'Winston's Hiccup': is the Jordan–Saudi kink a myth?", "tr": "'Winston'ın Hıçkırığı': Ürdün–Suudi kıvrımı efsane mi?"},
+      "geometry": {"mesh": [["Jordan", "Saudi Arabia"]]}, "focus": [37.8, 30.8, 14],
+      "year": "1925",
+      "instrument": {"en": "Hadda Agreement, 2 November 1925", "tr": "Hadda Anlaşması, 2 Kasım 1925"},
+      "drawnBy": {"en": "Sir Gilbert Clayton for Britain, with the Sultan of Nejd", "tr": "Britanya adına Sir Gilbert Clayton, Necid Sultanı ile birlikte"},
+      "text": {"en": "The sharp concave bend in the north exists because the Wadi Sirhan region and its main settlement, Kaf, went to Nejd in the British-led 1925 negotiations. The nickname 'Winston's Hiccup' links it to Winston Churchill. The 1925 treaty itself created only a short 9.24 km north–south segment along the 37th meridian east.", "tr": "Kuzeydeki keskin içbükey kıvrım, Britanya öncülüğündeki 1925 müzakerelerinde Vadi Sirhan bölgesinin ve ana yerleşimi Kaf'ın Necid'e verilmesinden doğdu. 'Winston'ın Hıçkırığı' lakabı onu Winston Churchill'e bağlar. 1925 antlaşmasının kendisi yalnızca 37. doğu meridyeni boyunca 9,24 km'lik kısa bir kuzey–güney parça yarattı."},
+      "myth": {"verdict": "myth", "en": "Myth: Churchill drew it one Sunday afternoon (after a drink, in some tellings). Fact: Churchill was not involved in the 1925 talks, and the 1921 Cairo Conference did not discuss the Nejd border. The story may derive from a misquoted 1936 speech about Transjordan itself.", "tr": "Efsane: Churchill bunu bir pazar öğleden sonra (bazı anlatımlarda içki sonrası) çizdi. Gerçek: Churchill 1925 görüşmelerinde yer almadı ve 1921 Kahire Konferansı Necid sınırını ele almadı. Hikâye, Transürdün'ün kendisiyle ilgili, yanlış aktarılmış 1936 tarihli bir konuşmadan türemiş olabilir."},
+      "sources": [{"t": "Jordan–Saudi Arabia border", "u": "https://en.wikipedia.org/wiki/Jordan%E2%80%93Saudi_Arabia_border"}, {"t": "Winston's Hiccup (redirect)", "u": "https://en.wikipedia.org/wiki/Winston%27s_Hiccup"}]
+    },
+    {
+      "id": "chile-argentina", "kind": "contrast",
+      "name": {"en": "Chile–Argentina: not straight, but a mountain rule", "tr": "Şili–Arjantin: düz değil, bir dağ kuralı"},
+      "geometry": {"mesh": [["Chile", "Argentina"]]},
+      "year": "1881 / 1902 / 1984",
+      "instrument": {"en": "Boundary Treaty of 23 July 1881; arbitration by Edward VII (1902); Treaty of Peace and Friendship (1984)", "tr": "23 Temmuz 1881 Sınır Antlaşması; Edward VII hakemliği (1902); Barış ve Dostluk Antlaşması (1984)"},
+      "drawnBy": {"en": "Chile and Argentina, with British arbitration and Vatican mediation", "tr": "Şili ve Arjantin; Britanya hakemliği ve Vatikan arabuluculuğuyla"},
+      "text": {"en": "The 1881 treaty put the boundary over the highest summits of the Andes that divide the waters. Whether that meant the highest peaks (favouring Argentina) or the drainage divide (favouring Chile) was argued over, and Edward VII arbitrated in 1902. At about 5,308 km it is South America's longest border; it is straight only in places in the far north and south.", "tr": "1881 antlaşması sınırı suları ayıran And Dağları'nın en yüksek zirveleri üzerine koydu. Bunun en yüksek zirveler (Arjantin lehine) mi, yoksa su bölümü çizgisi (Şili lehine) mi olduğu tartışıldı ve Edward VII 1902'de hakemlik yaptı. Yaklaşık 5.308 km ile Güney Amerika'nın en uzun sınırıdır; yalnızca uzak kuzey ve güneyde bazı yerlerde düzdür."},
+      "myth": {"verdict": "fact", "en": "A contrast case: a border can be a precise legal rule without being geometric. Sections such as Fitz Roy–Murallón in the Southern Patagonian Ice Field remain undefined.", "tr": "Karşıt örnek: sınır, geometrik olmadan da kesin bir hukuki kural olabilir. Güney Patagonya Buz Alanı'ndaki Fitz Roy–Murallón gibi bazı bölümler hâlâ belirsizdir."},
+      "sources": [{"t": "Argentina–Chile border", "u": "https://en.wikipedia.org/wiki/Argentina%E2%80%93Chile_border"}, {"t": "Boundary Treaty of 1881 between Chile and Argentina", "u": "https://en.wikipedia.org/wiki/Boundary_Treaty_of_1881_between_Chile_and_Argentina"}]
+    },
+    {
+      "id": "tordesillas", "kind": "historical",
+      "name": {"en": "Treaty of Tordesillas meridian (historical)", "tr": "Tordesillas Antlaşması meridyeni (tarihsel)"},
+      "geometry": {"lines": [[[-46.55, 80.0], [-46.55, -75.0]]]},
+      "year": "1494",
+      "instrument": {"en": "Treaty of Tordesillas, 7 June 1494", "tr": "Tordesillas Antlaşması, 7 Haziran 1494"},
+      "drawnBy": {"en": "The Crowns of Castile and Portugal (after papal bulls of 1493)", "tr": "Kastilya ve Portekiz Kraliyetleri (1493 papalık fermanlarının ardından)"},
+      "text": {"en": "The treaty set a meridian 370 leagues west of the Cape Verde islands, with Portugal's sphere to the east and Spain's to the west. It did not fix a longitude: historical reckonings range from about 42°W to 50°W, and the line drawn here (about 46.55°W) is one illustrative choice. It was a diplomatic claim between two crowns, never a border on land.", "tr": "Antlaşma, Yeşil Burun Adaları'nın 370 fersah batısında bir meridyen belirledi; doğusu Portekiz'in, batısı İspanya'nın etki alanıydı. Belirli bir boylam saptamadı: tarihsel hesaplar yaklaşık 42°B ile 50°B arasında değişir; burada çizilen çizgi (yaklaşık 46,55°B) örnek amaçlı bir seçimdir. İki kraliyet arasında diplomatik bir iddiaydı, karada hiçbir zaman bir sınır olmadı."},
+      "myth": {"verdict": "myth", "en": "Myth: it split the whole world along a surveyed line. Fact: the planned joint voyage to fix the line never happened; the opposite side of the globe was only settled by the Treaty of Zaragoza (1529).", "tr": "Efsane: dünyayı ölçülmüş bir çizgiyle ikiye böldü. Gerçek: çizgiyi saptamak için planlanan ortak sefer hiç yapılmadı; kürenin öbür yüzü ancak Zaragoza Antlaşması (1529) ile düzenlendi."},
+      "sources": [{"t": "Treaty of Tordesillas", "u": "https://en.wikipedia.org/wiki/Treaty_of_Tordesillas"}, {"t": "Treaty of Zaragoza", "u": "https://en.wikipedia.org/wiki/Treaty_of_Zaragoza"}]
+    },
+    {
+      "id": "mexico-us-west", "kind": "straight",
+      "name": {"en": "Mexico–USA west of the Rio Grande", "tr": "Meksika–ABD: Rio Grande'nin batısı"},
+      "geometry": {"lines": [[[-106.53, 31.78], [-108.21, 31.78], [-108.21, 31.33], [-111.07, 31.33], [-114.81, 32.49]], [[-114.72, 32.72], [-117.12, 32.53]]]},
+      "year": "1848 / 1853",
+      "instrument": {"en": "Treaty of Guadalupe Hidalgo (1848); Gadsden Purchase (1853)", "tr": "Guadalupe Hidalgo Antlaşması (1848); Gadsden Satın Alması (1853)"},
+      "drawnBy": {"en": "The United States and Mexico", "tr": "Amerika Birleşik Devletleri ve Meksika"},
+      "text": {"en": "East of El Paso the border is the Rio Grande (about 2,020 km of river), but to the west it is made of straight lines. These include the line from the Pacific to the Colorado River, a line to 31°20′N, 111°W and then along that parallel, and a run along the 31°47′ parallel. The 1853 Gadsden Purchase completed today's border, partly to secure land for a railway route. Line positions drawn here are approximate.", "tr": "El Paso'nun doğusunda sınır Rio Grande'dir (yaklaşık 2.020 km nehir), batısında ise düz çizgilerden oluşur. Bunlar Pasifik'ten Colorado Nehri'ne giden çizgiyi, 31°20′K–111°B noktasına giden çizgiyi, ardından o paralel boyunca ilerleyen bölümü ve 31°47′ paraleli üzerindeki bir bölümü içerir. 1853 Gadsden Satın Alması bugünkü sınırı tamamladı; amaçlardan biri bir demiryolu güzergâhı için arazi sağlamaktı. Burada çizilen çizgi konumları yaklaşık değerlerdir."},
+      "myth": null,
+      "sources": [{"t": "Mexico–United States border", "u": "https://en.wikipedia.org/wiki/Mexico%E2%80%93United_States_border"}]
+    },
+    {
+      "id": "four-corners", "kind": "straight",
+      "name": {"en": "US state lines: Colorado and the Four Corners", "tr": "ABD eyalet sınırları: Colorado ve Four Corners"},
+      "geometry": {"lines": [[[-109.05, 37.0], [-102.05, 37.0], [-102.05, 41.0], [-109.05, 41.0], [-109.05, 37.0]]]}, "focus": [-105.5, 39.0, 9],
+      "year": "1861–1925",
+      "instrument": {"en": "Act creating Colorado Territory (1861); Supreme Court ruling (1925)", "tr": "Colorado Bölgesi'ni kuran yasa (1861); Yüksek Mahkeme kararı (1925)"},
+      "drawnBy": {"en": "The US Congress and federal surveyors", "tr": "ABD Kongresi ve federal arazi ölçücüleri"},
+      "text": {"en": "Colorado is defined by two parallels and two meridians, so it looks like a rectangle (not exactly, since meridians converge northwards). The Four Corners Monument marks the only point where four US states meet. A survey of 1868 placed it about 1,800 feet (550 m) east of where Congress had intended; in 1925 the Supreme Court redefined the point where the original survey had put it.", "tr": "Colorado iki paralel ve iki meridyenle tanımlanır; bu yüzden dikdörtgene benzer (tam dikdörtgen değildir, çünkü meridyenler kuzeye doğru birbirine yaklaşır). Four Corners Anıtı, dört ABD eyaletinin buluştuğu tek noktayı işaretler. 1868 ölçümü noktayı Kongre'nin amaçladığı yerin yaklaşık 550 m (1.800 fit) doğusuna koydu; Yüksek Mahkeme 1925'te noktayı ilk ölçümün koyduğu yer olarak yeniden tanımladı."},
+      "myth": {"verdict": "nuance", "en": "'The monument is in the wrong place' is half true: it is not at the coordinates Congress meant, but it marks the point as the court redefined it. The rectangle drawn here is approximate.", "tr": "'Anıt yanlış yerde' sözü yarı doğrudur: Kongre'nin kastettiği koordinatta değildir, ama mahkemenin yeniden tanımladığı noktayı işaretler. Burada çizilen dikdörtgen yaklaşıktır."},
+      "sources": [{"t": "Four Corners", "u": "https://en.wikipedia.org/wiki/Four_Corners"}]
+    },
+    {
+      "id": "australia-129e", "kind": "straight",
+      "name": {"en": "Australia: Western Australia's 129th meridian", "tr": "Avustralya: Batı Avustralya'nın 129. meridyeni"},
+      "geometry": {"lines": [[[129.0, -14.87], [129.0, -31.68]]]},
+      "year": "1922",
+      "instrument": {"en": "1922 agreement setting the line by longitude 129°E (nominally)", "tr": "Çizgiyi 129°D boylamıyla belirleyen 1922 anlaşması (nominal olarak)"},
+      "drawnBy": {"en": "Australian colonial and state authorities; surveyors marked the junction in 1968", "tr": "Avustralya sömürge ve eyalet yönetimleri; kavşak 1968'de ölçücülerce işaretlendi"},
+      "text": {"en": "Western Australia is bounded on the east nominally by 129°E, which also forms the western edge of the Northern Territory and South Australia. The surveyed border deviates from the meridian, so it is not a single straight line. The borders meet at the 26th parallel south, at Surveyor Generals Corner, where two monuments were erected in 1968.", "tr": "Batı Avustralya'nın doğu sınırı nominal olarak 129°D'dir; bu aynı zamanda Kuzey Toprakları ve Güney Avustralya'nın batı sınırıdır. Ölçülen sınır meridyenden sapar, dolayısıyla tek bir düz çizgi değildir. Sınırlar, 26. güney paralelinde Surveyor Generals Corner'da buluşur; orada 1968'de iki anıt dikildi."},
+      "myth": {"verdict": "nuance", "en": "'Ruled straight along 129°E' is the nominal rule; the surveyed line deviates from the meridian.", "tr": "'129°D boyunca cetvelle çizilmiş' nominal kuraldır; ölçülen çizgi meridyenden sapar."},
+      "sources": [{"t": "129th meridian east", "u": "https://en.wikipedia.org/wiki/129th_meridian_east"}, {"t": "Western Australia", "u": "https://en.wikipedia.org/wiki/Western_Australia"}]
+    },
+    {
+      "id": "indonesia-png", "kind": "straight",
+      "name": {"en": "Indonesia–Papua New Guinea: the 141st meridian", "tr": "Endonezya–Papua Yeni Gine: 141. meridyen"},
+      "geometry": {"mesh": [["Indonesia", "Papua New Guinea"]]},
+      "year": "1885 / 1895 / 1973",
+      "instrument": {"en": "Anglo-German agreement (1885); Anglo-Dutch treaty (1895); Australia–Indonesia treaty (13 Feb 1973)", "tr": "Anglo-Alman anlaşması (1885); Anglo-Hollanda antlaşması (1895); Avustralya–Endonezya antlaşması (13 Şubat 1973)"},
+      "drawnBy": {"en": "Dutch, British and German colonial powers; later Australia and Indonesia", "tr": "Hollanda, Britanya ve Alman sömürge güçleri; sonra Avustralya ve Endonezya"},
+      "text": {"en": "The Dutch claimed the west of New Guinea, and Germany and Britain divided the east in the 1880s. The Anglo-Dutch treaty of 1895 delimited the common boundary at its present place, running along 141°E from the northern coast to the Fly River. It follows the river in a C-shaped curve, then resumes a meridian line at 141°01′10″E to the Torres Strait; the border is about 824 km long.", "tr": "Hollandalılar Yeni Gine'nin batısını talep etti; Almanya ve Britanya 1880'lerde doğuyu paylaştı. 1895 Anglo-Hollanda antlaşması ortak sınırı bugünkü yerinde belirledi: kuzey kıyısından Fly Nehri'ne kadar 141°D boyunca uzanır. Sınır nehri C biçiminde bir kıvrımla izler, sonra 141°01′10″D meridyen çizgisiyle Torres Boğazı'na devam eder; toplam uzunluk yaklaşık 824 km'dir."},
+      "myth": null,
+      "sources": [{"t": "Indonesia–Papua New Guinea border", "u": "https://en.wikipedia.org/wiki/Indonesia%E2%80%93Papua_New_Guinea_border"}]
+    },
+    {
+      "id": "caprivi", "kind": "straight",
+      "name": {"en": "Namibia's Caprivi Strip", "tr": "Namibya'nın Caprivi Şeridi"},
+      "geometry": {"mesh": [["Namibia", "Botswana"], ["Namibia", "Angola"]]}, "focus": [23.5, -18.2, 11],
+      "year": "1890",
+      "instrument": {"en": "Heligoland–Zanzibar Treaty (1890)", "tr": "Heligoland–Zanzibar Antlaşması (1890)"},
+      "drawnBy": {"en": "Britain and Germany; named after German Chancellor Leo von Caprivi", "tr": "Britanya ve Almanya; Alman Şansölyesi Leo von Caprivi'nin adını taşır"},
+      "text": {"en": "Germany obtained the strip from Britain in 1890 in exchange for giving up its interest in Zanzibar, and gained Heligoland in the same deal. The aim was access to the Zambezi River and a route to German East Africa. The strip is about 32 to 105 km wide and covers about 19,500 km².", "tr": "Almanya şeridi 1890'da Zanzibar'daki çıkarlarından vazgeçmesi karşılığında Britanya'dan aldı; aynı anlaşmayla Heligoland'ı da kazandı. Amaç Zambezi Nehri'ne erişim ve Alman Doğu Afrikası'na bir yol sağlamaktı. Şerit yaklaşık 32 ila 105 km genişliğindedir ve yaklaşık 19.500 km²'dir."},
+      "myth": {"verdict": "fact", "en": "The plan failed: the Zambezi proved unnavigable downstream because of Victoria Falls and other falls. The map highlights the Namibia–Botswana and Namibia–Angola borders, which include the strip's edges and straight sections outside it.", "tr": "Plan işe yaramadı: Zambezi, Victoria Şelaleleri ve diğer şelaleler nedeniyle aşağı kesimde gemi taşımacılığına elverişli çıkmadı. Harita, şeridin kenarlarını ve dışındaki düz bölümleri içeren Namibya–Botsvana ve Namibya–Angola sınırlarını vurgular."},
+      "sources": [{"t": "Caprivi Strip", "u": "https://en.wikipedia.org/wiki/Caprivi_Strip"}, {"t": "Heligoland–Zanzibar Treaty", "u": "https://en.wikipedia.org/wiki/Heligoland%E2%80%93Zanzibar_Treaty"}]
+    },
+    {
+      "id": "kenya-tanzania", "kind": "straight",
+      "name": {"en": "Kenya–Tanzania and the Kilimanjaro kink", "tr": "Kenya–Tanzanya ve Kilimanjaro kıvrımı"},
+      "geometry": {"mesh": [["Kenya", "Tanzania"]]}, "focus": [37.4, -3.3, 16],
+      "year": "1886 / 1890",
+      "instrument": {"en": "Anglo-German spheres-of-interest agreement (1886); Heligoland–Zanzibar Treaty (1890); surveyed from 1892", "tr": "Anglo-Alman nüfuz alanları anlaşması (1886); Heligoland–Zanzibar Antlaşması (1890); 1892'den itibaren ölçüldü"},
+      "drawnBy": {"en": "Britain and Germany; surveyed by the Smith brothers", "tr": "Britanya ve Almanya; Smith kardeşlerce ölçüldü"},
+      "text": {"en": "The two powers agreed their spheres of interest on the mainland in 1886, and the 1890 treaty set the border between German East Africa and the British East Africa Protectorate, though the exact line stayed unsurveyed until 1910. The line bends around Mount Kilimanjaro, leaving the mountain on the German side. The Smith brothers surveyed the 290 km section from the sea to Kilimanjaro, and George Edward Smith the remaining 480 km to Lake Victoria.", "tr": "İki güç 1886'da anakaradaki nüfuz alanlarını kararlaştırdı; 1890 antlaşması Alman Doğu Afrikası ile Britanya Doğu Afrikası Himayesi arasındaki sınırı belirledi, ancak kesin hat 1910'a kadar ölçülmedi. Çizgi Kilimanjaro Dağı çevresinde kıvrılır ve dağı Alman tarafında bırakır. Smith kardeşler denizden Kilimanjaro'ya kadar 290 km'lik bölümü, George Edward Smith ise Victoria Gölü'ne kadar kalan 480 km'yi ölçtü."},
+      "myth": {"verdict": "myth", "en": "Myth: Queen Victoria gave Kilimanjaro to her grandson Kaiser Wilhelm II as a birthday present. Fact: no documented evidence supports this; the line came from Anglo-German colonial negotiation. (Wikipedia's Kilimanjaro article notes only that the summit was named after Wilhelm in 1889.)", "tr": "Efsane: Kraliçe Victoria, Kilimanjaro'yu torunu Kaiser II. Wilhelm'e doğum günü hediyesi olarak verdi. Gerçek: bunu destekleyen belgeli bir kanıt yoktur; çizgi Anglo-Alman sömürge pazarlığından çıktı. (Vikipedi'nin Kilimanjaro maddesi yalnızca zirvenin 1889'da Wilhelm'in adıyla anıldığını belirtir.)"},
+      "sources": [{"t": "German East Africa", "u": "https://en.wikipedia.org/wiki/German_East_Africa"}, {"t": "Heligoland–Zanzibar Treaty", "u": "https://en.wikipedia.org/wiki/Heligoland%E2%80%93Zanzibar_Treaty"}, {"t": "Mount Kilimanjaro", "u": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"}]
+    },
+    {
+      "id": "turkey-syria", "kind": "straight",
+      "name": {"en": "Türkiye–Syria: the border that follows a railway", "tr": "Türkiye–Suriye: demiryolunu izleyen sınır"},
+      "geometry": {"mesh": [["Turkey", "Syria"]]},
+      "year": "1921 / 1923 / 1939",
+      "instrument": {"en": "Ankara Agreement (20 Oct 1921); Treaty of Lausanne (1923); Hatay annexation (1939)", "tr": "Ankara Anlaşması (20 Ekim 1921); Lozan Antlaşması (1923); Hatay'ın katılımı (1939)"},
+      "drawnBy": {"en": "France (Syria mandate) and the Ankara government, then Türkiye", "tr": "Fransa (Suriye mandası) ve Ankara hükümeti, sonra Türkiye"},
+      "text": {"en": "The 1921 Franco-Turkish agreement drew a frontier more favourable to Türkiye than the line proposed in the 1920 Treaty of Sèvres, and the 1923 Lausanne treaty set the present shape. Much of the border follows the southern track of the Baghdad Railway along roughly the 37th parallel, from Al-Rai to Nusaybin and Qamishli. Türkiye annexed Hatay in 1939.", "tr": "1921 Fransız-Türk anlaşması, 1920 Sevr Antlaşması'nda önerilen çizgiden Türkiye lehine bir sınır çizdi; 1923 Lozan Antlaşması bugünkü biçimi belirledi. Sınırın büyük bölümü, kabaca 37. paralel boyunca Bağdat Demiryolu'nun güney hattını, yani Er-Rai'den Nusaybin ve Kamışlı'ya kadar olan kesimi izler. Türkiye, Hatay'ı 1939'da kendi topraklarına kattı."},
+      "myth": {"verdict": "fact", "en": "The railway really did become the border, which is why the line is straight where the track is straight.", "tr": "Demiryolu gerçekten sınır oldu; bu yüzden hat, ray düz olan yerde düzdür."},
+      "sources": [{"t": "Syria–Turkey border", "u": "https://en.wikipedia.org/wiki/Syria%E2%80%93Turkey_border"}]
+    },
+    {
+      "id": "saudi-yemen", "kind": "straight",
+      "name": {"en": "Saudi Arabia–Yemen: lines across the Empty Quarter", "tr": "Suudi Arabistan–Yemen: Boş Çeyrek boyunca çizgiler"},
+      "geometry": {"mesh": [["Saudi Arabia", "Yemen"]]},
+      "year": "1934 / 2000",
+      "instrument": {"en": "Treaty of Taif (12 May 1934); Treaty of Jeddah (June 2000)", "tr": "Taif Antlaşması (12 Mayıs 1934); Cidde Antlaşması (Haziran 2000)"},
+      "drawnBy": {"en": "Saudi Arabia and Yemen", "tr": "Suudi Arabistan ve Yemen"},
+      "text": {"en": "The 1934 Treaty of Taif ended a brief war but drew only a partial boundary inland. The 2000 Treaty of Jeddah finalised the whole line of about 1,307 km. In the east it crosses the Rub' al Khali desert in a series of straight segments, which dip south to keep Al Wadiah inside Saudi Arabia.", "tr": "1934 Taif Antlaşması kısa bir savaşı bitirdi, ancak iç kesimde yalnızca kısmi bir sınır çizdi. 2000 Cidde Antlaşması yaklaşık 1.307 km'lik çizginin tamamını kesinleştirdi. Doğuda Rub' el-Hali çölünü bir dizi düz parça halinde geçer; bu parçalar, Al Wadiah'ı Suudi Arabistan içinde tutmak için güneye sarkar."},
+      "myth": null,
+      "sources": [{"t": "Saudi Arabia–Yemen border", "u": "https://en.wikipedia.org/wiki/Saudi_Arabia%E2%80%93Yemen_border"}, {"t": "Treaty of Jeddah (2000)", "u": "https://en.wikipedia.org/wiki/Treaty_of_Jeddah_(2000)"}]
+    },
+    {
+      "id": "wsahara-mauritania", "kind": "straight",
+      "name": {"en": "Western Sahara–Mauritania: Franco-Spanish lines", "tr": "Batı Sahra–Moritanya: Fransız-İspanyol çizgileri"},
+      "geometry": {"mesh": [["W. Sahara", "Mauritania"]]},
+      "year": "1900 / 1904 / 1956",
+      "instrument": {"en": "Franco-Spanish treaties of 1900 and 1904; confirmed 1956 (demarcated 1957)", "tr": "1900 ve 1904 Fransız-İspanyol antlaşmaları; 1956'da teyit (1957'de sınırlandırma)"},
+      "drawnBy": {"en": "France and Spain", "tr": "Fransa ve İspanya"},
+      "text": {"en": "The 1900 treaty set the line between Rio de Oro and French West Africa, and the 1904 treaty extended it north to the Algerian tripoint. The 1,564 km border runs straight south for 146 km, west along the 26th parallel for 334 km, south along the 12th meridian west, and west again along 21°20′N for 408 km. After the 1975 Madrid Accords Mauritania held a southern zone until it withdrew in 1979.", "tr": "1900 antlaşması Rio de Oro ile Fransız Batı Afrikası arasındaki çizgiyi belirledi; 1904 antlaşması onu kuzeyde Cezayir üçlü noktasına kadar uzattı. 1.564 km'lik sınır, 146 km güneye düz iner, 334 km boyunca 26. paralel boyunca batıya gider, 12. batı meridyeni boyunca güneye iner ve 21°20′K boyunca 408 km daha batıya yönelir. 1975 Madrid Anlaşmaları'ndan sonra Moritanya, 1979'da çekilene kadar güney bölgesini elinde tuttu."},
+      "myth": null,
+      "sources": [{"t": "Mauritania–Western Sahara border", "u": "https://en.wikipedia.org/wiki/Mauritania%E2%80%93Western_Sahara_border"}]
+    },
+    {
+      "id": "russia-china-amur", "kind": "contrast",
+      "name": {"en": "Russia–China: the Amur, a river contrast", "tr": "Rusya–Çin: Amur, bir nehir karşıtlığı"},
+      "geometry": {"mesh": [["Russia", "China"]]},
+      "year": "1689 / 1858 / 1860 / 2004",
+      "instrument": {"en": "Treaties of Nerchinsk (1689), Aigun (1858), Convention of Peking (1860); 1991 agreement; 2004 Complementary Agreement", "tr": "Nerçinsk (1689), Aygun (1858) antlaşmaları, Pekin Sözleşmesi (1860); 1991 anlaşması; 2004 Tamamlayıcı Anlaşma"},
+      "drawnBy": {"en": "The Qing and Russian empires; later the Soviet Union/Russia and China", "tr": "Çing ve Rus imparatorlukları; sonra Sovyetler Birliği/Rusya ve Çin"},
+      "text": {"en": "Much of this border of about 4,209 km follows rivers: the Argun, the Amur down to its confluence with the Ussuri, then the Ussuri. Nerchinsk set the line along the Argun and Shilka, Aigun moved the eastern line to the Amur, and the 1860 Convention of Peking ceded land that is now Primorsky Krai to Russia. The 2004 agreement divided Bolshoy Ussuriysky Island, and the transfer ceremony was held in 2008.", "tr": "Yaklaşık 4.209 km'lik bu sınırın büyük bölümü nehirleri izler: Argun, Ussuri ile birleştiği yere kadar Amur, sonra Ussuri. Nerçinsk çizgiyi Argun ve Şilka boyunca koydu, Aygun doğu çizgisini Amur'a taşıdı, 1860 Pekin Sözleşmesi bugünkü Primorsky bölgesini Rusya'ya bıraktı. 2004 anlaşması Bolşoy Ussuriyski Adası'nı paylaştırdı; devir töreni 2008'de yapıldı."},
+      "myth": {"verdict": "nuance", "en": "A contrast: rivers shift and braid, so river borders curve and can leave island-by-island disputes, whereas a parallel or meridian does not move.", "tr": "Karşıtlık: nehirler yer değiştirir ve kollara ayrılır, bu yüzden nehir sınırları kıvrılır ve ada ada anlaşmazlık bırakabilir; oysa bir paralel ya da meridyen yer değiştirmez."},
+      "sources": [{"t": "China–Russia border", "u": "https://en.wikipedia.org/wiki/China%E2%80%93Russia_border"}]
+    }
+  ],
+  "quiz": [
+    {"en": "Winston Churchill drew the Jordan–Saudi 'hiccup' one Sunday afternoon.", "tr": "Winston Churchill, Ürdün–Suudi 'hıçkırığını' bir pazar öğleden sonra çizdi.", "answer": false,
+     "why": {"en": "Myth. The kink comes from the 1925 Hadda Agreement, negotiated by Sir Gilbert Clayton; Churchill was not involved.", "tr": "Efsane. Kıvrım, Sir Gilbert Clayton'ın yürüttüğü 1925 Hadda Anlaşması'ndan gelir; Churchill süreçte yer almadı."}, "ref": "winstons-hiccup"},
+    {"en": "Queen Victoria gave Kilimanjaro to Kaiser Wilhelm II as a birthday gift.", "tr": "Kraliçe Victoria, Kilimanjaro'yu Kaiser II. Wilhelm'e doğum günü hediyesi olarak verdi.", "answer": false,
+     "why": {"en": "Myth. The line came from Anglo-German negotiation (1886, 1890); there is no documented evidence of a gift.", "tr": "Efsane. Çizgi Anglo-Alman pazarlığından (1886, 1890) çıktı; hediye olduğuna dair belgeli kanıt yok."}, "ref": "kenya-tanzania"},
+    {"en": "Bir Tawil, between Egypt and Sudan, is claimed by neither country.", "tr": "Mısır ile Sudan arasındaki Bir Tavil'i hiçbir ülke talep etmiyor.", "answer": true,
+     "why": {"en": "Fact. The 1899 and 1902 lines assign it to different states, so each prefers the other line and neither claims it.", "tr": "Gerçek. 1899 ve 1902 çizgileri onu farklı devletlere verir; her biri diğer çizgiyi tercih ettiği için kimse talep etmez."}, "ref": "egypt-sudan-22"},
+    {"en": "The 1916 Sykes–Picot Agreement drew today's Syria–Iraq border.", "tr": "1916 Sykes–Picot Anlaşması bugünkü Suriye–Irak sınırını çizdi.", "answer": false,
+     "why": {"en": "Myth. That border comes from Franco-British mandate agreements of 1920–23 (Paulet–Newcombe) and a 1932 review.", "tr": "Efsane. Bu sınır, 1920–23 Fransız-Britanya manda anlaşmalarından (Paulet–Newcombe) ve 1932 incelemesinden gelir."}, "ref": "syria-iraq"},
+    {"en": "Part of the Türkiye–Syria border follows a railway line.", "tr": "Türkiye–Suriye sınırının bir bölümü bir demiryolu hattını izler.", "answer": true,
+     "why": {"en": "Fact. Much of it follows the southern Baghdad Railway track, per the 1921 Ankara Agreement and 1923 Lausanne treaty.", "tr": "Gerçek. 1921 Ankara Anlaşması ve 1923 Lozan Antlaşması uyarınca büyük bölümü güneydeki Bağdat Demiryolu hattını izler."}, "ref": "turkey-syria"},
+    {"en": "The Treaty of Tordesillas divided the world along a surveyed meridian.", "tr": "Tordesillas Antlaşması dünyayı ölçülmüş bir meridyen boyunca böldü.", "answer": false,
+     "why": {"en": "Myth. The joint voyage to fix the line never took place, and historical estimates range from about 42°W to 50°W.", "tr": "Efsane. Çizgiyi saptamak için ortak sefer hiç yapılmadı; tarihsel tahminler yaklaşık 42°B ile 50°B arasında değişir."}, "ref": "tordesillas"}
+  ]
+}

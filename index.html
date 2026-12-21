@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Straight Lines — Why are some borders dead straight?</title>
+<meta name="description" content="An interactive explainer on straight borders: parallels, meridians, railways and the myths around them. English and Turkish.">
+<meta name="color-scheme" content="light dark">
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/d3@7.9.0/dist/d3.min.js" integrity="sha384-CjloA8y00+1SDAUkjs099PVfnY2KmDC2BZnws9kh8D/lX1s46w6EPhpXdqMfjK6i" crossorigin="anonymous" defer></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js" integrity="sha384-Ukv1p/xTma6P4/2bY5KzWBw+ydSpXmhCMtyciIQVDJ1RmOxtCYNMF1uXT9T63H67" crossorigin="anonymous" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-i18n="skip">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <p class="brand" aria-hidden="true">▬ ▬ ▬</p>
+    <button id="lang-btn" class="btn ghost" type="button" lang="tr" aria-label="Switch language to Turkish">Türkçe</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="wrap hero">
+    <h1 data-i18n="title">Straight Lines</h1>
+    <p class="sub" data-i18n="sub">Why are some borders dead straight?</p>
+    <p class="intro" data-i18n="intro"></p>
+  </section>
+
+  <section class="wrap explorer" aria-labelledby="listTitle">
+    <div id="map" class="map">
+      <svg id="map-svg" role="img" aria-label="World map" preserveAspectRatio="xMidYMid meet"></svg>
+      <div class="zoombtns">
+        <button id="zoom-in" class="btn sq" type="button" data-i18n-aria="zoomIn" aria-label="Zoom in">+</button>
+        <button id="zoom-out" class="btn sq" type="button" data-i18n-aria="zoomOut" aria-label="Zoom out">−</button>
+        <button id="zoom-reset" class="btn sq" type="button" data-i18n-aria="reset" aria-label="Reset view">⟲</button>
+      </div>
+    </div>
+    <p class="hint" data-i18n="zoomHint"></p>
+    <ul class="legend">
+      <li><span class="sw s1"></span><span data-i18n="legStraight"></span></li>
+      <li><span class="sw s2"></span><span data-i18n="legContrast"></span></li>
+      <li><span class="sw s3"></span><span data-i18n="legHist"></span></li>
+      <li><span class="sw s4"></span><span data-i18n="legDetected"></span></li>
+    </ul>
+    <div class="toggles">
+      <label><input type="checkbox" id="show-detected"> <span data-i18n="showDetected"></span></label>
+      <label><input type="checkbox" id="shade"> <span data-i18n="shade"></span></label>
+    </div>
+
+    <div class="panel-grid">
+      <article id="card" class="card" aria-live="polite"><p class="placeholder">Loading…</p></article>
+      <div>
+        <h2 id="listTitle" data-i18n="listTitle">All featured borders</h2>
+        <ul id="border-list" class="chips"></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap stat" aria-labelledby="stTitle">
+    <h2 id="stTitle" data-i18n="stTitle"></h2>
+    <p data-i18n="stLead"></p>
+    <p id="chart-status" class="status" role="status"></p>
+    <div id="chart"></div>
+    <details class="method">
+      <summary data-i18n="methodTitle"></summary>
+      <ol id="method-list"></ol>
+      <h3 data-i18n="caveatsTitle"></h3>
+      <ul id="caveat-list"></ul>
+    </details>
+  </section>
+
+  <section class="wrap quiz" aria-labelledby="qTitle">
+    <h2 id="qTitle" data-i18n="qTitle"></h2>
+    <p data-i18n="qLead"></p>
+    <div id="quiz" class="quizbox"></div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <h2 data-i18n="footSources"></h2>
+    <p data-i18n="footData"></p>
+    <p class="made"><span data-i18n="made">Made with Claude</span> · <a href="https://tugrulcan.com/" rel="noopener" data-i18n="home">tugrulcan.com</a></p>
+  </div>
+</footer>
+</body>
+</html>
